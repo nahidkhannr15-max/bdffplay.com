@@ -1,0 +1,6 @@
+{
+  "name": "SuroBot Studio",
+  "description": "AI Voice Generator, Own Voice Audio Editor, and Telegram Voice Bot powered by Gemini",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
